@@ -912,7 +912,7 @@ TABLA DE TALLES (ANCHO x LARGO):
         category: "Polímero",
         stock: 25,
         website: "/contact",
-        price: 4400,
+        price: 5300,
     },
     {
         id: 35,
