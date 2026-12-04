@@ -161,7 +161,7 @@ export const productsData: Product[] = [
         category: "Textiles",
         stock: null,
         website: "/contact",
-        price: 5900,
+        price: 6900,
         variants: [
             {
                 colorName: "Remera Blanca Spun",
@@ -868,7 +868,7 @@ TABLA DE TALLES (ANCHO x LARGO):
         category: "Cerámica",
         stock: 20,
         website: "/contact",
-        price: 5300,
+        price: 5400,
     },
     {
         id: 50,
