@@ -923,7 +923,7 @@ TABLA DE TALLES (ANCHO x LARGO):
         category: "Polímero",
         stock: 25,
         website: "/contact",
-        price: 4600,
+        price: 4900,
         variants: [
             {
                 colorName: "Vista Principal",
@@ -951,7 +951,7 @@ TABLA DE TALLES (ANCHO x LARGO):
         category: "Polímero",
         stock: 20,
         website: "/contact",
-        price: 4900,
+        price: 5200,
         variants: [
             {
                 colorName: "Blanco",
@@ -1494,7 +1494,7 @@ TABLA DE TALLES (ANCHO x LARGO):
         category: "Polímero",
         stock: 20,
         website: "/contact",
-        price: 8900,
+        price: 9750,
         details: `Características principales del set:
 • Yerbera con amplia capacidad (hasta 400g de yerba aprox.).
 • Azucarera con capacidad hasta 200g de azúcar.
