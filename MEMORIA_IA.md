@@ -462,10 +462,10 @@
   - **[SISTEMA DE PLANTILLAS DESCARGABLES (PDF)]**:
     - Se agregó el campo `downloadableTemplates?: ProductTemplate[]` a `types/index.ts`.
     - Se implementó en `ProductModal.tsx` una sección visual premium con iconos `FileDown` que permite descargar directamente los 4 PDFs de estampa para la Taza Muchi:
-      - *Diseño 1 - Flores* (`/product/DiseñoFloresMuchi.pdf`)
-      - *Diseño 2 - Corazones* (`/product/DiseñoCorazonesMuchi.pdf`)
-      - *Diseño 3 - Conejo* (`/product/DiseñoConejoMuchi.pdf`)
-      - *Diseño 4 - Corazones Líneas* (`/product/DiseñoCorazonesMuchi_2.pdf`)
+      - _Diseño 1 - Flores_ (`/product/DiseñoFloresMuchi.pdf`)
+      - _Diseño 2 - Corazones_ (`/product/DiseñoCorazonesMuchi.pdf`)
+      - _Diseño 3 - Conejo_ (`/product/DiseñoConejoMuchi.pdf`)
+      - _Diseño 4 - Corazones Líneas_ (`/product/DiseñoCorazonesMuchi_2.pdf`)
   - **[CI/GITHUB FIX]**: Se corrigió parámetro `img` sin utilizar en `ProductsContent.tsx:167` que disparaba error en `next lint` durante los checks automáticos de GitHub Actions / Vercel. `npm run lint` pasa ahora con éxito (0 errores).
 
 - **11/09/2026 - Integración de Tabla de Talles para Remeras de Niños:**
@@ -514,15 +514,15 @@
   - **[NUEVO PRODUCTO - ACERO / ALUMINIO]**: Se agregó el **Vaso Quencher Sublimable 1,2L** (`id: 78`, $19.000) en [`data.tsx`](file:///d:/Proyectos/Locales/DaianaGrabarNosUne/data.tsx) dentro de la categoría `"Acero / Aluminio"`:
     - **Imagen principal**: `/product/Vaso Quencher  Sublimable 1,2L-3.jpeg` (100% Sublimable).
     - **Variantes interactivas**:
-      - *100% Sublimable* (`/product/Vaso Quencher  Sublimable 1,2L-3.jpeg`)
-      - *Pico Intercambiable* (`/product/Vaso Quencher  Sublimable 1,2L-1.jpeg`)
-      - *Tapa a Rosca* (`/product/Vaso Quencher  Sublimable 1,2L-2.jpeg`)
+      - _100% Sublimable_ (`/product/Vaso Quencher  Sublimable 1,2L-3.jpeg`)
+      - _Pico Intercambiable_ (`/product/Vaso Quencher  Sublimable 1,2L-1.jpeg`)
+      - _Tapa a Rosca_ (`/product/Vaso Quencher  Sublimable 1,2L-2.jpeg`)
     - **Ficha técnica (`details`)**: Capacidad 1,2 L (1200 ml), acero inoxidable de doble pared con retención térmica frío/calor, tapa a rosca hermética con pico intercambiable, manija ergonómica reforzada e incluye sorbete.
 
 - **15/10/2026 - Incorporación de Papel Especial Tatufan:**
   - **[NUEVO PRODUCTO - PAPELES ESPECIALES]**: Se agregó **Papel Especial Tatufan** (`id: 79`, $3.400 por hoja/juego) en [`data.tsx`](file:///d:/Proyectos/Locales/DaianaGrabarNosUne/data.tsx) dentro de la categoría `"Papeles especiales"`:
     - **Imagen principal**: `/product/PapelEspecialTatufan.jpeg` (portada oficial Tatufan by Art-Jet).
-    - **Variante**: *Hoja A4* (`/product/PapelEspecialTatufan.jpeg`, $3.400).
+    - **Variante**: _Hoja A4_ (`/product/PapelEspecialTatufan.jpeg`, $3.400).
     - **Ficha técnica (`details`)**: Formato A4, marca Art-Jet. Contenido del juego: (1) hoja imprimible con tinta al agua / inkjet + (1) hoja de transferencia para tatuajes temporales. Diseñado para aplicar con agua sobre la piel.
   - **[FILTRADO COMPATIBLE]**: Se actualizó la lógica en [`ProductsContent.tsx`](file:///d:/Proyectos/Locales/DaianaGrabarNosUne/app/products/ProductsContent.tsx) para asegurar que el producto aparezca tanto en el filtro `"Papeles especiales"` como de forma complementaria en `"Insumos para estampar"`.
 
@@ -549,9 +549,9 @@
 - **07/11/2026 - Incorporación de Contenedor Cuadrado Tipo Taper:**
   - **[NUEVO PRODUCTO - PLÁSTICO]**: Se agregó **Contenedor cuadrado tipo taper Medida 10.5x10.5x7 cm** (`id: 82`, $1.490, `/product/ContenedorCuadradoTipoTaperMedida10.5x10.5x7Cm.jpeg`) al catálogo en `data.tsx` dentro de la categoría `"Plástico"`.
   - **[VARIANTES INTERACTIVAS & COLORES]**: Se incorporaron 9 variantes interactivas de color y acabado:
-    - *Colores Pasteles:* Rosa Pastel, Celeste Pastel, Amarillo Pastel, Salmón Pastel, Lila Pastel.
-    - *Colores Fuertes:* Rojo Fuerte, Verde Fuerte, Azul Fuerte.
-    - *Línea Especial:* Glitter con gradiente distintivo.
+    - _Colores Pasteles:_ Rosa Pastel, Celeste Pastel, Amarillo Pastel, Salmón Pastel, Lila Pastel.
+    - _Colores Fuertes:_ Rojo Fuerte, Verde Fuerte, Azul Fuerte.
+    - _Línea Especial:_ Glitter con gradiente distintivo.
   - **[FICHA TÉCNICA (details)]**: Se documentaron medidas exactas (10.5 x 10.5 x 7 cm), material plástico libre de BPA, tapa hermética a presión y aplicaciones (souvenirs, golosineros, viandas escolares, orden en el hogar).
   - **[CALIDAD & VALIDACIÓN]**: Verificación exitosa de TypeScript (`npx tsc --noEmit`) y ESLint (`next lint`) con 0 advertencias y 0 errores.
 
@@ -579,14 +579,10 @@
   - **[NEXT CONFIG]**: Se configuró `images: { unoptimized: true, remotePatterns: [] }` en [next.config.ts](file:///d:/Proyectos/Locales/DaianaGrabarNosUne/next.config.ts) para servir los `.webp` directo desde CDN sin consumir Transformations ni Cache Writes de Vercel.
   - **[CALIDAD & VALIDACIÓN]**: Verificación exitosa de `npx tsc --noEmit` y `npm run lint` con 0 errores y 0 advertencias.
 
-
-
-
-
-
 ---
 
 ## 🖼️ Protocolo de Optimización de Imágenes (Vercel Free Tier)
+
 > **Objetivo:** Evitar exceder los límites gratuitos de Vercel (`Image Optimization - Cache Writes`, `Transformations` y `Cache Reads`) y reducir drásticamente `Deployment Storage` y `Fast Data Transfer`.
 
 Cuando se solicite optimizar las imágenes del proyecto, ejecutar estos 4 pasos:
@@ -602,7 +598,7 @@ Cuando se solicite optimizar las imágenes del proyecto, ejecutar estos 4 pasos:
 
 3. **Desactivar optimización on-demand en `next.config.*`:**
    - Agregar `unoptimized: true` dentro de `images` en `next.config.ts` / `next.config.mjs` (manteniendo `remotePatterns` si existen).
-   - De este modo `<Image>` sigue funcionando con *lazy loading*, `priority` y sin CLS, pero sirve los `.webp` pre-optimizados directo desde la CDN estática de Vercel con **0 Transformations** y **0 Cache Writes**.
+   - De este modo `<Image>` sigue funcionando con _lazy loading_, `priority` y sin CLS, pero sirve los `.webp` pre-optimizados directo desde la CDN estática de Vercel con **0 Transformations** y **0 Cache Writes**.
 
 4. **Verificación y regla a futuro:**
    - Ejecutar `npx tsc --noEmit` y confirmar `0` errores.
