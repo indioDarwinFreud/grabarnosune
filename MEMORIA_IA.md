@@ -571,6 +571,39 @@
   - **[UBICACIÓN & DETALLES]**: `location: "Textiles - Medias"`. Se documentó ficha técnica (`details`) con diseño anatómico y elástico, refuerzo y compresión en zonas clave, ideal para entrenamientos, partidos y personalización.
   - **[CALIDAD & VALIDACIÓN]**: Verificación exitosa de TypeScript (`npx tsc --noEmit`) y ESLint (`npm run lint`) con 0 errores y 0 advertencias.
 
+- **17/12/2026 - Optimización Masiva de Imágenes (Protocolo Vercel Free Tier):**
+  - **[CONVERSIÓN A WEBP]**: Se instaló `sharp` como `devDependency` y se convirtieron 185 imágenes de `public/` (`.png`, `.jpg`, `.jpeg`) a formato `.webp` con redimensionamiento máximo (`1600px` general / `1920px` hero-banners) y eliminación de originales pesados.
+  - **[EXCEPCIÓN PNG OPTIMIZADO]**: Se mantuvo `/logo con nombre.png` en PNG optimizado (`compressionLevel: 9, palette: true, quality: 85`) para compatibilidad con `ogImage` (WhatsApp/Facebook) e íconos, reduciéndolo de 28.7 KB a 15.1 KB.
+  - **[REDUCCIÓN DE PESO]**: El peso total de imágenes en `public/` bajó de **38.84 MB** a **5.39 MB** (**86.1% de reducción**).
+  - **[ACTUALIZACIÓN DE REFERENCIAS]**: Se actualizaron 245 rutas en 8 archivos (`config.ts`, `data.tsx`, `app/about/page.tsx`, `app/products/ProductsContent.tsx`, `AboutPreview.tsx`, `CategoryBanners.tsx`, `HeroStatic.tsx`, `MaterialsGrid.tsx`) verificando 248 referencias totales con **0 faltantes**.
+  - **[NEXT CONFIG]**: Se configuró `images: { unoptimized: true, remotePatterns: [] }` en [next.config.ts](file:///d:/Proyectos/Locales/DaianaGrabarNosUne/next.config.ts) para servir los `.webp` directo desde CDN sin consumir Transformations ni Cache Writes de Vercel.
+  - **[CALIDAD & VALIDACIÓN]**: Verificación exitosa de `npx tsc --noEmit` y `npm run lint` con 0 errores y 0 advertencias.
 
 
 
+
+
+
+---
+
+## 🖼️ Protocolo de Optimización de Imágenes (Vercel Free Tier)
+> **Objetivo:** Evitar exceder los límites gratuitos de Vercel (`Image Optimization - Cache Writes`, `Transformations` y `Cache Reads`) y reducir drásticamente `Deployment Storage` y `Fast Data Transfer`.
+
+Cuando se solicite optimizar las imágenes del proyecto, ejecutar estos 4 pasos:
+
+1. **Convertir y comprimir imágenes de `public/` a `.webp` (con `sharp`):**
+   - Convertir `.png`, `.jpg` y `.jpeg` dentro de `public/` a `.webp` usando `.rotate()`, `.resize({ width: 1600, height: 1600, fit: 'inside', withoutEnlargement: true })` (o `1920` para imágenes de hero/banners grandes) y `.webp({ quality: 80, effort: 5 })` (`82` para hero).
+   - **Excepción:** Mantener en `.png` optimizado (`compressionLevel: 9, palette: true, quality: 85`) el logo principal, favicon y/o imagen `ogImage` (WhatsApp/Facebook requieren PNG/JPG para previsualización). No tocar `.svg`.
+   - Eliminar los archivos originales pesados (`.png`/`.jpg`/`.jpeg`) ya convertidos (leer con `fs.readFileSync` antes de pasar a `sharp` para evitar bloqueos `EBUSY` en Windows).
+
+2. **Actualizar referencias en el código:**
+   - Buscar en `app/`, `components/`, `data/`, `config.*`, etc. todas las rutas que apunten a los archivos convertidos y cambiar su extensión a `.webp`.
+   - Verificar mediante script que todas las rutas de imágenes referenciadas existan en `public/` (`0` faltantes).
+
+3. **Desactivar optimización on-demand en `next.config.*`:**
+   - Agregar `unoptimized: true` dentro de `images` en `next.config.ts` / `next.config.mjs` (manteniendo `remotePatterns` si existen).
+   - De este modo `<Image>` sigue funcionando con *lazy loading*, `priority` y sin CLS, pero sirve los `.webp` pre-optimizados directo desde la CDN estática de Vercel con **0 Transformations** y **0 Cache Writes**.
+
+4. **Verificación y regla a futuro:**
+   - Ejecutar `npx tsc --noEmit` y confirmar `0` errores.
+   - **Regla permanente:** Toda imagen nueva que se agregue a `public/` debe subirse ya optimizada en `.webp` (idealmente < 250–300 KB).

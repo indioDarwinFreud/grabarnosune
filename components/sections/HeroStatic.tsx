@@ -57,7 +57,7 @@ export default function HeroStatic() {
         >
             {/* Capa de fondo decorativa: Rastro de rodillo de prueba en el borde derecho (look imprenta) */}
             <div className="absolute right-0 top-0 bottom-0 w-24 md:w-36 bg-primary/[0.01] border-l border-primary/5 pointer-events-none -z-10 overflow-hidden">
-                <div className="absolute inset-0 bg-[url('/grabar nos une palabra repetida textura.png')] bg-repeat-y bg-contain opacity-[0.03]" />
+                <div className="absolute inset-0 bg-[url('/grabar nos une palabra repetida textura.webp')] bg-repeat-y bg-contain opacity-[0.03]" />
             </div>
 
             {/* Iluminación radial suave de fondo */}

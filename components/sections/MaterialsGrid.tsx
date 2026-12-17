@@ -17,7 +17,7 @@ const materials: MaterialItem[] = [
         id: 1,
         title: "Cerámica",
         description: "Tazas de cerámica nacional, importada triple AAA y tazas Orca.",
-        image: "/Ceramica.jpeg",
+        image: "/Ceramica.webp",
         badge: "Piezas & Tazas",
         href: "/products?category=Cer%C3%A1mica"
     },
@@ -25,7 +25,7 @@ const materials: MaterialItem[] = [
         id: 2,
         title: "Textil",
         description: "Remeras de algodón peinado, spun, modal, gorras trucker y prendas listas para sublimación, DTF o vinilo.",
-        image: "/Textil.jpeg",
+        image: "/Textil.webp",
         badge: "Prendas & Accesorios",
         href: "/products?category=Textil"
     },
@@ -33,7 +33,7 @@ const materials: MaterialItem[] = [
         id: 3,
         title: "Polímero",
         description: "Mates, tazas y artículos plásticos irrompibles con recubrimiento de polímero brillante de alta calidad para sublimar.",
-        image: "/POLIMERO.png",
+        image: "/POLIMERO.webp",
         badge: "Alta Resistencia",
         href: "/products?category=Pol%C3%ADmero"
     },
@@ -41,7 +41,7 @@ const materials: MaterialItem[] = [
         id: 4,
         title: "Insumos para Estampar",
         description: "Tintas CMYK importadas de alta densidad, aerosol activador Sublimate, cintas térmicas y consumibles de taller.",
-        image: "/INSUMOS DE TRABAJO.png",
+        image: "/INSUMOS DE TRABAJO.webp",
         badge: "Consumibles",
         href: "/products?category=Insumos+para+estampar"
     },
@@ -49,7 +49,7 @@ const materials: MaterialItem[] = [
         id: 5,
         title: "Cartón",
         description: "Cajas de presentación, packagings reforzados y rompecabezas listos para sublimar tu marca o foto favorita.",
-        image: "/CARTON.png",
+        image: "/CARTON.webp",
         badge: "Packaging",
         href: "/products?category=Cart%C3%B3n"
     },
@@ -57,7 +57,7 @@ const materials: MaterialItem[] = [
         id: 6,
         title: "Papeles Especiales",
         description: "Hojas de sublimación premium, papeles autoadhesivos holográficos y láminas plásticas termocontraíbles.",
-        image: "/PAPELES ESPECIALES.png",
+        image: "/PAPELES ESPECIALES.webp",
         badge: "Insumos Estrella",
         href: "/products?category=Papeles+especiales"
     },
@@ -65,7 +65,7 @@ const materials: MaterialItem[] = [
         id: 7,
         title: "Plástico",
         description: "Vasos milkshake, cubiertos personalizables BPA free y souvenirs en plásticos rígidos de múltiples colores.",
-        image: "/PLASTICO.png",
+        image: "/PLASTICO.webp",
         badge: "Bazar & Souvenirs",
         href: "/products?category=Pl%C3%A1stico"
     },
@@ -73,7 +73,7 @@ const materials: MaterialItem[] = [
         id: 8,
         title: "Madera",
         description: "Placas de madera MDF, posavasos, cuadros y objetos personalizables con acabado natural listos para estampar.",
-        image: "/MADERA.png",
+        image: "/MADERA.webp",
         badge: "MDF & Arte",
         href: "/products?category=Madera"
     },
@@ -81,7 +81,7 @@ const materials: MaterialItem[] = [
         id: 9,
         title: "Acero / Aluminio",
         description: "Termos, botellas, jarras y artículos de acero inoxidable o aluminio sublimables. Alta durabilidad y acabado metálico premium.",
-        image: "/product/acero aluminio.png",
+        image: "/product/acero aluminio.webp",
         badge: "Premium Metálico",
         href: "/products?category=Acero"
     }

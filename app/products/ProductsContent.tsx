@@ -293,49 +293,49 @@ const infoGuides: InfoGuide[] = [
         id: 1,
         title: "Guía de Medidas (Remeras)",
         description: "Cómo medir una remera para elegir el talle correcto sin errores.",
-        image: "/ComoTomarMedidasRemeras.png",
+        image: "/ComoTomarMedidasRemeras.webp",
         category: "Talles"
     },
     {
         id: 2,
         title: "Tabla de Talles Adultos Unisex",
         description: "Medidas exactas de ancho y largo de axila a axila para remeras de adulto.",
-        image: "/product/TABLA DE TALLES ADULTOS UNISEX.png",
+        image: "/product/TABLA DE TALLES ADULTOS UNISEX.webp",
         category: "Talles"
     },
     {
         id: 3,
         title: "Tabla de Talles Niños",
         description: "Medidas de ancho y largo por talle (4 al 12) para remeras infantiles.",
-        image: "/TallesNiños.jpeg",
+        image: "/TallesNiños.webp",
         category: "Talles"
     },
     {
         id: 4,
         title: "Tipos de Telas y Estampado",
         description: "Diferencias entre Spun y Modal para sublimar y personalizar.",
-        image: "/TiposDeRemeras.png",
+        image: "/TiposDeRemeras.webp",
         category: "Telas"
     },
     {
         id: 5,
         title: "Ficha de Telas para Sublimar",
         description: "Especificaciones de peso y composición de nuestras telas de remera.",
-        image: "/TipoRemeraParaSublimar.png",
+        image: "/TipoRemeraParaSublimar.webp",
         category: "Materiales"
     },
     {
         id: 6,
         title: "Detalles de Cuello Estándar",
         description: "Información de costuras, hilados y tapacosturas de remeras.",
-        image: "/TipoRemeraSublimarCuelloEstandar.png",
+        image: "/TipoRemeraSublimarCuelloEstandar.webp",
         category: "Calidad"
     },
     {
         id: 7,
         title: "Catálogo e Hilados Textil",
         description: "Detalles y opciones de remeras listas para personalizar.",
-        image: "/CatalogoRemeras.png",
+        image: "/CatalogoRemeras.webp",
         category: "Confección"
     }
 ];

@@ -1,7 +1,7 @@
 # Documentación Técnica — Grabar Nos Une
 
-**Fecha de Última Actualización:** 17/11/2026
-**Versión del Proyecto:** 3.9 (Incorporación de Medias de Fútbol a Textiles)
+**Fecha de Última Actualización:** 17/12/2026
+**Versión del Proyecto:** 4.0 (Optimización masiva de imágenes a WebP y configuración `unoptimized: true` para Vercel Free Tier)
 
 
 ---
@@ -57,15 +57,15 @@ Este documento detalla la arquitectura técnica, estructura de carpetas y propó
 │       └── separador.tsx         # Línea decorativa entre secciones
 │
 ├── public/                        # Archivos estáticos
-│   ├── logo con nombre.png       # Logo corporativo (header, footer, og:image)
-│   ├── textura para fondo.png    # Textura de rodillo (fondo del tema activo)
-│   ├── grabar nos une palabra repetida textura.png  # Textura para tarjetas (Hero)
+│   ├── logo con nombre.png       # Logo corporativo optimizado (header, footer, og:image)
+│   ├── textura para fondo.webp   # Textura de rodillo (fondo del tema activo)
+│   ├── grabar nos une palabra repetida textura.webp # Textura para tarjetas (Hero)
 │   ├── fonts/Brizel.ttf          # Tipografía de marca artesanal
-│   ├── product/                  # ~88 imágenes reales de productos (carpeta unificada)
+│   ├── product/                  # Imágenes reales de productos optimizadas en .webp
 │   └── assets/
-│       ├── grabar_about.png
-│       ├── banner_papeles.png
-│       └── banner_sustratos.png
+│       ├── grabar_about.webp
+│       ├── banner_papeles.webp
+│       └── Taza8k.webp
 │
 ├── config.ts                     # [CRÍTICO] Configuración global del sitio
 ├── data.tsx                      # [CRÍTICO] Datos del sitio (productos, testimonios, menú)

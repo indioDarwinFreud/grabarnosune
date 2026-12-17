@@ -43,7 +43,7 @@ export default function AboutPage() {
                             {/* Imagen Principal: Taller/Personalizado */}
                             <div className="relative aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl border border-primary/10 bg-white/50 rotate-[-1.5deg] hover:rotate-0 transition-transform duration-500 z-10">
                                 <Image
-                                    src="/assets/grabar_about.png"
+                                    src="/assets/grabar_about.webp"
                                     alt="Taller Grabar Nos Une"
                                     fill
                                     className="object-cover"
@@ -54,7 +54,7 @@ export default function AboutPage() {
                             {/* Imagen Secundaria: Taza Orca superpuesta, simulando un producto final listo */}
                             <div className="absolute -bottom-8 -right-6 w-1/2 aspect-square rounded-2xl overflow-hidden shadow-xl border-4 border-white bg-white rotate-[3deg] hover:rotate-0 transition-transform duration-500 z-20 hidden sm:block">
                                 <Image
-                                    src="/product/taza_orca.png"
+                                    src="/product/taza_orca.webp"
                                     alt="Personalizados Taza Orca"
                                     fill
                                     className="object-cover"

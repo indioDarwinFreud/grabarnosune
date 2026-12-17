@@ -24,7 +24,7 @@ export const siteConfig = {
             cardBody: "#534255",
             cardMuted: "#88748C"
         },
-        backgroundImage: "/textura para fondo.png",
+        backgroundImage: "/textura para fondo.webp",
         backgroundImageSize: "400px",
         backgroundImageRepeat: "repeat",
         cardImage: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E"

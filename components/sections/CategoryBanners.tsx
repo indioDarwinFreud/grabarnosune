@@ -35,7 +35,7 @@ export default function CategoryBanners() {
                         >
                             <div className="absolute right-0 top-0 w-full md:w-1/2 h-full z-0">
                                 <Image
-                                    src="/assets/banner_papeles.png"
+                                    src="/assets/banner_papeles.webp"
                                     alt="Insumos para sublimación"
                                     fill
                                     className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-50 md:opacity-85"
@@ -74,7 +74,7 @@ export default function CategoryBanners() {
                             }}
                         >
                             <Image
-                                src="/assets/Taza8k.png"
+                                src="/assets/Taza8k.webp"
                                 alt="Sustratos e importados"
                                 fill
                                 className="object-cover transition-transform duration-700 group-hover:scale-105 opacity-40 group-hover:opacity-60"

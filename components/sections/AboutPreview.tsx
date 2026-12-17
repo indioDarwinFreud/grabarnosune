@@ -21,7 +21,7 @@ export default function AboutPreview() {
                         <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent z-10 pointer-events-none" />
                         
                         <Image
-                            src="/GrabarTaza.jpeg"
+                            src="/GrabarTaza.webp"
                             alt="Taller Grabar Nos Une"
                             fill
                             className="object-contain p-6 transform hover:scale-102 transition-transform duration-700"
